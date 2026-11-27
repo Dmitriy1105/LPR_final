@@ -1,3 +1,6 @@
+<img width="144" height="35" alt="image" src="https://github.com/user-attachments/assets/1b02c52d-4181-4c22-a7ff-f468fa91c091" />
+
+
 # Карта ЛПР
 
 Прототип интерактивной карты участников принятия решений для кейса КРОК. Требования находятся в [docs/case.pdf](docs/case.pdf), текстовая копия — в [docs/case.md](docs/case.md).
